@@ -1,0 +1,16 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #10161d;
+  height: 100%;
+  overflow: hidden;
+}
+
+canvas#game {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  margin: 0 auto;
+  cursor: none;
+  background: #1c2b3a;
+}
